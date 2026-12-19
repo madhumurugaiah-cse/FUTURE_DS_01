@@ -1,12 +1,12 @@
-#Superstore Sales Analysis
+# Superstore Sales Analysis
 
-##Future Interns – Data Science Task 1
+## Future Interns – Data Science Task 1
 
-##Project Overview
+## Project Overview
 
 This project focuses on analyzing Superstore sales data to identify sales trends, profit patterns, product performance, and regional performance.
 
-##Objectives
+## Objectives
 
 - Analyze overall sales and profit.
 - Identify top-performing categories and sub-categories.
@@ -14,7 +14,7 @@ This project focuses on analyzing Superstore sales data to identify sales trends
 - Understand regional performance.
 - Examine the impact of discounts on profitability.
 
-##Tools & Technologies
+## Tools & Technologies
 
 - Python
 - Pandas
@@ -23,7 +23,7 @@ This project focuses on analyzing Superstore sales data to identify sales trends
 - Seaborn
 - Google Colab
 
-##Project Workflow
+## Project Workflow
 
 1. Data Loading
 2. Data Exploration
@@ -32,18 +32,18 @@ This project focuses on analyzing Superstore sales data to identify sales trends
 5. Data Visualization
 6. Business Insights and Recommendations
 
-##Key Findings
+## Key Findings
 
 - Technology was the highest-selling category.
 - West was the leading region in sales and profit.
 - Copiers generated the highest sub-category profit.
 - Tables showed the highest losses.
 
-##Conclusion
+## Conclusion
 
 The analysis helped identify important sales and profitability patterns and provided insights that can support better business decisions.
 
-##Project Notebook
+## Project Notebook
 
 [View Superstore Sales Analysis](./superstore_sales_analysis.ipynb)
 
