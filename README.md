@@ -48,5 +48,6 @@ The analysis helped identify important sales and profitability patterns and prov
 [View Superstore Sales Analysis](./superstore_sales_analysis.ipynb)
 
 ## Dataset
-- File: `Sales - Superstore.xlsx.csv`
+- File: [Sales - Superstore.xlsx.csv](Sales%20-%20Superstore.xlsx.csv)
 - Source: Kaggle
+
