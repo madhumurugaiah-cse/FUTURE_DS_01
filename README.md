@@ -20,7 +20,6 @@ This project focuses on analyzing Superstore sales data to identify sales trends
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 - Google Colab
 
 ## Project Workflow
