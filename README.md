@@ -1,6 +1,6 @@
 # Superstore Sales Analysis
 
-## Future Interns – Data Science Task 1
+## Future Interns – Data Science & Analytics | Task 1
 
 ## Project Overview
 
@@ -41,6 +41,10 @@ This project focuses on analyzing Superstore sales data to identify sales trends
 ## Conclusion
 
 The analysis helped identify important sales and profitability patterns and provided insights that can support better business decisions.
+
+## Business Sales Performance Dashboard
+
+![Business Sales Performance Dashboard](superstore_sales_dashboard_linkedin_github.png)
 
 ## Project Notebook
 
